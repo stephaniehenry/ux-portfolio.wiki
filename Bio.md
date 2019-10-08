@@ -1,11 +1,17 @@
-300 Word
-
-
-150 Word
-
+Elevator
+Stephanie J Henry is an upcoming and passionate User Experience designer, excited to work in Virtual Reality, video game design, and app design after graduation. She will graduate from Eastern Washington University in June of 2020, with a bachelor’s in Visual Communication Design and a User Experience Certificate. 
 
 75 Word
+Stephanie J Henry is an upcoming and passionate User Experience designer, excited to work in Virtual Reality, video game design, and app design after graduation. She will graduate from Eastern Washington University in June of 2020, with a bachelor’s in Visual Communication Design and a User Experience Certificate. She has experience using Adobe Illustrator, Photoshop, InDesign, and After Effects, along with Sketch, Figma, and InVision. She enjoys incorporating hand-drawn and painted elements into her designs.
 
+150 Word
+Stephanie J Henry is an upcoming and passionate User Experience designer, excited to work in Virtual Reality, video game design, and app design after graduation. She will graduate from Eastern Washington University in June of 2020, with a bachelor’s in Visual Communication Design and a User Experience Certificate. She has experience using Adobe Illustrator, Photoshop, InDesign, and After Effects, along with Sketch, Figma, and InVision. She also knows HTML and CSS. She enjoys incorporating hand-drawn and painted elements into her designs. Stephanie started at Eastern in 2017, excited to learn about design, but unsure what she wanted to do with it after graduation. During her time at Eastern, she had the opportunity to explore different aspects of design including layout, packaging, branding, motion, app and web design, and emerging design. In 2019, Stephanie took her first user experience and web classes and realized that was what she wanted to do. 
 
-Elevator Pitch
+300 Word
+Stephanie J Henry is an upcoming and passionate User Experience designer, excited to work in Virtual Reality, video game design, and app design after graduation. She will graduate from Eastern Washington University in June of 2020, with a bachelor’s in Visual Communication Design and a User Experience Certificate. She has experience using Adobe Illustrator, Photoshop, InDesign, and After Effects, along with Sketch, Figma, and InVision. She also knows HTML and CSS. She enjoys incorporating hand-drawn and painted elements into her designs. 
 
+Stephanie started at Eastern in 2017, excited to learn about design, but unsure what she wanted to do with it after graduation. Before starting at Eastern, Stephanie dreamed about working in the gaming industry, but was convinced she wasn’t “creative” enough, so she studied elementary education and then American Sign Language. In 2016, she finally realized that she was interested in graphic design and was capable of it. During her time at Eastern, she had the opportunity to explore different aspects of design including layout, packaging, branding, motion, app and web design, and emerging design. In 2019, Stephanie took her first user experience and web classes and realized that was what she wanted to do. She has worked on concepting an app to help people choose and find the right pet for their lifestyle. She is currently working on creating and developing a series of children’s games, drawing inspiration from trading card games such as Magic the Gathering, as well as Dungeons and Dragons and Pokemon. She is also working on creating the branding and packaging for these games.
+
+In her free time, Stephanie enjoys reading fantasy novels, creative writing, drawing, painting, and playing video games, both alone and with friends.
+
+Stephanie grew up in Omaha, Nebraska, and to Spokane, Washington in 2014. She lives with her mother, younger sister, and one cat.
